@@ -11,9 +11,9 @@ Aplicativo Android do entregador MobiRota.
 
 ## Versão de demonstração
 
-- **Demo 0.2.2:** [mobirota-entregador-demo.apk](https://github.com/guimafx/download-mobirota/raw/main/mobirota-entregador-demo.apk)
+- **Demo 0.2.3:** [mobirota-entregador-demo.apk](https://github.com/guimafx/download-mobirota/raw/main/mobirota-entregador-demo.apk)
 
-Use esta versão para testar com uma operadora cadastrada no demo (demo-frota.engageit.com.br e os endereços `*.mobirota.engageit.com.br`). Ela entra no ambiente de demonstração, com dados fictícios. As duas versões são o mesmo app: instalar uma por cima da outra troca o ambiente.
+Use esta versão para testar com uma operadora cadastrada no demo (frota-admin.demo.mobirota.com.br e os endereços `*.demo.mobirota.com.br`). Ela entra no ambiente de demonstração, com dados fictícios. As duas versões são o mesmo app: instalar uma por cima da outra troca o ambiente.
 
 ## Como instalar
 
@@ -37,10 +37,10 @@ SHA-256 da versão 0.2.1:
 47d7ec25588ef3c87540d180650a193c293c104a011796481a76ed4ae07098b4
 ```
 
-SHA-256 da versão de demonstração 0.2.2-demo (`mobirota-entregador-demo.apk`):
+SHA-256 da versão de demonstração 0.2.3-demo (`mobirota-entregador-demo.apk`):
 
 ```
-fefabc0ce0c1dc011530c11ffec93d9bc77da5c72f362b7462613810e81fdf9e
+753975f644740a55771cb830b57a7babeeb6ece191f9cc1e03ac3968cfcd27a7
 ```
 
 SHA-256 da versão 0.2.0:
